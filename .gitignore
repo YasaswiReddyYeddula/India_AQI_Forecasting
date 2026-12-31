@@ -1,0 +1,9 @@
+models/trained_models.pkl
+data/interim/
+data/processed/india_aqi_features.csv
+data/raw/air_quality_daily.csv
+data/raw/weather_daily.csv
+venv/
+.venv/
+__pycache__/
+kaggle.json
