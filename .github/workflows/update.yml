@@ -2,7 +2,7 @@ name: Daily data update
 
 on:
   schedule:
-    - cron: "30 3 * * *"   # 03:30 UTC = 9:00 AM IST
+        - cron: "47 1 * * *"   # 01:47 UTC = 7:17 AM IST
   workflow_dispatch:        # adds a "Run workflow" button
 
 permissions:
