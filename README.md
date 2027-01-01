@@ -2,6 +2,33 @@
 
 An interactive dashboard that analyses air quality in 50 Indian cities and forecasts the next day's AQI. The data refreshes automatically through GitHub Actions.
 
+## 📖 About the Project
+
+Air pollution affects people's health, but raw pollution readings are hard to understand. This project turns daily air quality data from 50 Indian cities into a simple dashboard. Users can see which cities are more polluted, how air quality has changed over time and what the next day's AQI may be.
+
+## 🌫️ What is AQI?
+
+The **Air Quality Index (AQI)** is a single number that describes how polluted the air is. **The higher the number, the worse the air.**
+
+| AQI | Category | Possible health impact |
+|---|---|---|
+| 0–50 | Good | Minimal impact |
+| 51–100 | Satisfactory | Minor breathing discomfort for sensitive people |
+| 101–200 | Moderate | Discomfort for people with lung or heart disease, children and older adults |
+| 201–300 | Poor | Breathing discomfort for most people on long exposure |
+| 301–400 | Very Poor | Respiratory illness on long exposure |
+| 401–500 | Severe | Affects healthy people and seriously affects those with existing diseases |
+
+Common pollutants include PM2.5, PM10, NO₂, SO₂, CO and ozone. This project uses a **particulate matter (PM) based AQI**, so its values can differ from the official CPCB AQI.
+
+## 🎯 Objectives
+
+- Explore AQI patterns across Indian cities
+- Compare cities and spot pollution trends
+- Forecast the next day's AQI using machine learning
+- Keep the dashboard data updated automatically
+
+
 ### 🚀 Live Demo
 
 **https://india-aqi-forecasting.onrender.com**
